@@ -1,0 +1,9 @@
+uint8[] cmd_81_state
+uint8[] cmd_87_software
+uint8[] cmd_88_hardware
+uint8[] cmd_89_param
+uint8[] cmd_8a_date
+uint8[] cmd_b0_drive_full
+uint8[] cmd_b1_drive_base
+uint8[] cmd_b2_charge
+uint8[] cmd_b3_remote

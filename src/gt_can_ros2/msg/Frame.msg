@@ -1,0 +1,12 @@
+uint8[] id_10_velocity
+uint8[] id_11_speed
+uint8[] id_12_current
+uint8[] id_13_rc_rocker
+uint8[] id_14_rc_key
+uint8[] id_20_state
+uint8[] id_21_charge
+uint8[] id_30_drive_error
+uint8[] id_40_parameter
+uint8[] id_41_software_version
+uint8[] id_42_hardware_version
+uint8[] id_43_date

@@ -1,0 +1,16 @@
+bool power_low
+bool position_error
+bool hall_error
+bool current_over
+bool drive_over
+bool eeprom_error
+bool igbt_error
+bool drive_hot
+bool motor_error
+bool current_error
+bool speed_error
+bool motor_hot
+bool power_hight
+bool run_error
+bool hot_warn
+bool reserved
