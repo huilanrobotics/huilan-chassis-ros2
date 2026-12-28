@@ -23,6 +23,7 @@ Official open-source **ROS 2** driver packages and shared message definitions fo
 | `pt_can_ros2` | **PT-01 Pro / PT-03** | 4WD Heavy-Duty Differential | CAN 2.0B (500 kbps) | `pt_can_ros2.launch.py` | [PT-01 Pro](https://huilanrobotics.com/products/pt-01pro/) · [PT-03](https://huilanrobotics.com/products/pt-03/) |
 | `pt_ros2` | **PT-01 Pro / PT-03** | 4WD Heavy-Duty Differential | UART / RS-232 (115200 bps) | `pt_ros2.launch.py` | [PT-01 Pro](https://huilanrobotics.com/products/pt-01pro/) |
 | `dali_bms_ros2` | **All Series (Dali BMS)** | Battery Management Telemetry | UART (9600 bps) | `dali_bms_ros2.launch.py` | [Resource Center](https://huilanrobotics.com/resources/) |
+| `lifting_platform_ros` | **Electric Lifting Platform** | Vertical Lift Actuator (ROS) | UART / RS-232 (115200 bps) | `lifting_platform_ros.launch` | [Mobile Manipulation](https://huilanrobotics.com/applications/mobile-manipulation/) |
 | `robot_ros2_msgs` | **Shared Messages** | Common Chassis & BMS `.msg` definitions | — | Required by all drivers | [ROS 2 SDK Guide](https://huilanrobotics.com/resources/ros2-sdk/) |
 
 > Looking for 3D URDF & STL simulation models (`DT-01`, `DT-01 Pro`, `HT-01 Mini`)? See our companion repository: [huilan-urdf-models](https://github.com/huilanrobotics/huilan-urdf-models).
@@ -119,3 +120,15 @@ All series follow the same clean `/<series>/...` topic convention (`dt`, `gt`, `
 ## License
 
 Released under the **MIT License**. See [LICENSE](./LICENSE).
+
+---
+
+## Companion Repositories & Engineering Documentation
+
+- **3D URDF & STL Chassis Models:** [huilan-urdf-models](https://github.com/huilanrobotics/huilan-urdf-models) (`DT-01`, `DT-01 Pro`, `HT-01 Mini`)
+- **6-DOF Mobile Manipulator URDF & Python SDK:** [huilan-mobile-manipulator-ros2](https://github.com/huilanrobotics/huilan-mobile-manipulator-ros2) (`ZKF-150` arm + parallel gripper)
+- **Industrial Fleet API Reference (MQTT / Modbus TCP / HTTP REST v2):** [huilanrobotics.com/resources/fleet-api-guide/](https://huilanrobotics.com/resources/fleet-api-guide/)
+- **ROS 2 Humble & Nav2 CAN Bus Integration Guide:** [Read Tutorial](https://huilanrobotics.com/blog/ros2-humble-nav2-can-bus-robot-chassis-integration/)
+- **ROS 2 Autonomous Driving Robot (Ackermann + LiDAR + RTK):** [Read Blueprint](https://huilanrobotics.com/blog/ros2-autonomous-driving-robot-ackermann-chassis/)
+- **Outdoor Tracked Inspection UGV Selection Guide:** [Read Guide](https://huilanrobotics.com/blog/tracked-robot-chassis-outdoor-inspection-guide/)
+- **AMR Battery Sizing & 24/7 Auto-Charging Guide:** [Read Guide](https://huilanrobotics.com/blog/amr-battery-sizing-runtime-calculation-24-7-operations/)
