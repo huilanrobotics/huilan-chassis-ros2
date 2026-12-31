@@ -109,6 +109,14 @@ All series follow the same clean `/<series>/...` topic convention (`dt`, `gt`, `
 
 ---
 
+## Standalone SocketCAN Tools & Nav2 Examples (`v1.2.0`)
+
+- **`tools/socketcan/`** — Zero-dependency Linux SocketCAN bring-up script (`bringup_can0.sh`) and Python 3 standard-library CAN 2.0B frame monitor & bench E-stop tester (`huilan_can_monitor.py`, matching exact `0x010`–`0x030` RX / `0x001` TX layouts in `dt_can_control.cpp`).
+- **`examples/nav2/`** — ROS 2 Humble Nav2 topic-remap bridge (`dt_nav2_bridge.launch.py`, remapping `/dt/velocity_ctrl -> /cmd_vel` and `/dt/odom_info -> /odom`) plus calibrated reference YAML configs for **DT-01 Pro** (`dt01pro_nav2_params.yaml`) and **MT-04 Pro Ackermann** (`mt04pro_ackermann_nav2_params.yaml`).
+- **`mt_can_ros2` fix (`v1.2.0`):** Fixed `/mt/lamp_ctrl` subscription handle overwrite in `src/mt_can_ros2/src/mt_can_control.cpp`.
+
+---
+
 ## Documentation & Commercial Support
 
 - **Datasheets & 2D/3D Drawings:** https://huilanrobotics.com/resources/

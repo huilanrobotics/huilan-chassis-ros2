@@ -38,7 +38,7 @@ MtCanControl::MtCanControl(void) : Node("mt_can_ros2_node")
   {
     pkgSetVelocity(twist->linear.x, twist->angular.z);
   });
-  sub_.stop_ctrl = create_subscription<std_msgs::msg::Bool>("/mt/lamp_ctrl", 100,
+  sub_.lamp_ctrl = create_subscription<std_msgs::msg::Bool>("/mt/lamp_ctrl", 100,
   [this](const std_msgs::msg::Bool::ConstSharedPtr enable)
   {
     pkgSetLamp(enable->data);
